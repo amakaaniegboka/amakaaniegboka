@@ -1,66 +1,34 @@
-# GitHub Learning Lab
+# Chiamaka Aniegboka
 
-A practical record of my learning journey in programming, data analytics and applied AI.
+**Business Strategy & Consulting | Product Management | Programme Management | Business Growth | Emerging Markets | Research & Innovation**
 
-I am building foundational technical skills through structured coursework, hands-on exercises and small projects. This repository documents what I have studied, what I have practised, and what I plan to learn next.
+I am a serial founder, business strategist and product manager with over a decade of experience building and managing businesses across different sectors.
 
-## Current learning focus
+My work spans business strategy, commercial operations, product development, programme management, customer experience and business growth. Having built and operated businesses, I understand what it takes to move from an idea to execution, make decisions in uncertain environments, build the right systems and create businesses that can grow sustainably.
 
-- **Git and GitHub:** repositories, files, Markdown and commits.
-- **Python:** syntax, variables, data types, type conversion, functions, return values, loops, comparison operators and conditional statements.
-- **Data analytics:** spreadsheet analysis, data preparation, cleaning, exploration and communicating findings.
-- **SQL and databases:** planned learning area.
-- **AI evaluation:** planned practice in reviewing model outputs, following task rubrics and documenting evidence.
+I work across business strategy and consulting, product management, business growth and emerging markets, with a focus on the relationship between business, technology and innovation. I am interested in how organisations identify opportunities, understand markets, develop products, make better decisions and translate ideas into commercial value.
 
-> Learning status: beginner. Topics listed as future learning areas are goals, not claims of proficiency.
+My work and writing also examine technology adoption, innovation, entrepreneurship and the realities of building businesses in African markets.
 
-## Repository structure
+## Selected Work & Writing
 
-```text
-GitHub-Learning-Lab/
-├── README.md
-├── notes/
-│   ├── lesson-01.md
-│   └── lesson-02-functions-and-conditionals.md
-└── exercises/
-    └── lesson-02-functions-and-conditionals.py
-```
+A selection of my writing on business, product thinking, growth and innovation.
 
-## Learning notes
+- **Business building and operations:** [Ownership Looks Different From the Other Side](https://medium.com/@amakaaniegboka/ownership-looks-different-from-the-other-side-e01d268d748f)
+- **Business strategy and growth:** [Medium articles on business strategy and growth](https://medium.com/@amakaaniegboka)
+- **Product management and research:** [Medium articles on product management and research](https://medium.com/@amakaaniegboka)
+- **Emerging markets, AI and innovation:** [The African AI Advantage](https://medium.com/@amakaaniegboka/the-african-ai-advantage-e1d9981cc7ed)
+- **Research:** [Beyond AI Adoption: Understanding Whether Nigerian SMEs Are Ready to Turn AI into Business Value](https://medium.com/@amakaaniegboka/beyond-ai-adoption-understanding-whether-nigerian-smes-are-ready-to-turn-ai-into-business-value-89f6afc6e3e6)
 
-| Lesson | Topic | Status |
-|---|---|---|
-| [Lesson 01](notes/lesson-01.md) | GitHub foundations | Documented |
-| [Lesson 02](notes/lesson-02-functions-and-conditionals.md) | Python functions and conditional statements | Documented from coursework |
+## Research & Innovation
 
-## Practical exercises
+My research interests include AI adoption and organisational readiness, business productivity, emerging-market innovation and the commercialisation of technology. I am particularly interested in understanding the conditions that enable businesses to turn technology and innovation into practical value.
 
-- [Lesson 02 Python exercises](exercises/lesson-02-functions-and-conditionals.py)
+## Technical Work
 
-## Learning roadmap
+This profile also includes selected technical exercises and practical work as I build on my foundational knowledge of programming and explore how technology can support business and product problem-solving.
 
-1. Git and GitHub foundations
-2. Python fundamentals, functions and control flow
-3. Python data structures, files and error handling
-4. Data cleaning and preparation
-5. SQL fundamentals, filtering, aggregation and joins
-6. Exploratory data analysis and visualisation
-7. Applied projects using public or appropriately licensed datasets
-8. Introductory AI evaluation workflows and quality review
+## Connect
 
-The roadmap will be updated as I progress. A topic will only be marked completed when I have studied and practised it.
-
-## Working principles
-
-- Explain the question and approach before writing code.
-- Keep practice exercises small, readable and reproducible.
-- Use public or appropriately licensed datasets.
-- Do not publish confidential business, client or personal information.
-- Never commit passwords, API keys, access tokens or other credentials.
-- Write clear commit messages that describe each change.
-
-## About this repository
-
-This is a learning log and developing portfolio, not a claim of professional proficiency in every listed tool. Exercises and projects will be added as I complete them.
-
-**Learning by building, documenting and improving.**
+- [LinkedIn](https://www.linkedin.com/in/chiamakaaniegboka/)
+- [Medium](https://medium.com/@amakaaniegboka)
