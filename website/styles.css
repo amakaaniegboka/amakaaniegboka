@@ -430,3 +430,10 @@ body:has(.ph2) .jump .in{justify-content:center}
 .nh2 h1{max-width:none;margin:0}
 .nh2 p{max-width:none;margin:0;padding-bottom:8px}
 @media(max-width:820px){.nh2{grid-template-columns:1fr;row-gap:22px}.nh2 p{padding-bottom:0}}
+
+/* Intros: heading on top, description underneath running the full width */
+.ph2,.nh2{display:block}
+.ph2 h1{margin:28px 0 22px}
+.ph2 .sub{max-width:none;margin:0;padding-bottom:0;text-wrap:wrap}
+.nh2 h1{margin:0}
+.nh2 p{max-width:none;margin:26px 0 0;padding-bottom:0;text-wrap:wrap}
