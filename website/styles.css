@@ -449,3 +449,5 @@ body:has(.ph2) .jump .in{justify-content:center}
 @media(max-width:970px) and (min-width:821px){.ar a{font-size:.74rem;padding:9px 6px}.ar{gap:4px}}
 
 .callout h2{font-size:clamp(1.5rem,2.9vw,2.6rem);max-width:none;text-wrap:balance}
+
+.nh p{text-wrap:pretty}
