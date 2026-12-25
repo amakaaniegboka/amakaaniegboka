@@ -442,3 +442,8 @@ body:has(.ph2) .jump .in{justify-content:center}
 @media(min-width:821px){.jump .in,body:has(.ph2) .jump .in{justify-content:space-between;font-size:1.05rem}}
 /* Intro descriptions run the full width on every page */
 .page-head .sub,.nh p{max-width:none}
+
+/* Area pills fill the full row */
+@media(min-width:821px){.ar{flex-wrap:nowrap}.ar a{flex:1 1 auto;text-align:center;white-space:nowrap}}
+@media(min-width:1281px){.ar{gap:10px}.ar a{font-size:1.04rem;padding:15px 14px}}
+@media(max-width:970px) and (min-width:821px){.ar a{font-size:.74rem;padding:9px 6px}.ar{gap:4px}}
