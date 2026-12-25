@@ -437,3 +437,8 @@ body:has(.ph2) .jump .in{justify-content:center}
 .ph2 .sub{max-width:none;margin:0;padding-bottom:0;text-wrap:wrap}
 .nh2 h1{margin:0}
 .nh2 p{max-width:none;margin:26px 0 0;padding-bottom:0;text-wrap:wrap}
+
+/* Tabs spread across the full width on all case-study and research pages */
+@media(min-width:821px){.jump .in,body:has(.ph2) .jump .in{justify-content:space-between;font-size:1.05rem}}
+/* Intro descriptions run the full width on every page */
+.page-head .sub,.nh p{max-width:none}
