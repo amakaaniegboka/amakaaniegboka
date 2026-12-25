@@ -408,3 +408,8 @@ section.wrap,.cp,.explorer,.ex{border-top:0!important}
 .rs2{grid-template-columns:1fr 1fr}
 .rs2 .rq{font-size:clamp(1.35rem,2.1vw,1.85rem);line-height:1.35;letter-spacing:-.01em;margin:0;max-width:20em}
 @media(max-width:820px){.bx-t .bx-txt{grid-template-columns:1fr;gap:12px}.rs2{grid-template-columns:1fr}.rs2 .rq{margin-bottom:6px}}
+
+/* contact links: three across, two rows, equal size */
+.cl .ln{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:460px}
+.cl .ln a{display:flex;align-items:center;justify-content:center;text-align:center;margin:0}
+@media(max-width:480px){.cl .ln{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}}
